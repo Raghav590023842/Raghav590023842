@@ -36,7 +36,7 @@ I am an aspiring Cybersecurity Engineer and Computer Science student focused on 
 ---
 
 ## 🤝 Connect with Me
-- **LinkedIn:** www.linkedin.com/in/raghav-vij-b81611379
+- **LinkedIn:** www.linkedin.com/in/raghavvij23842
 - **Gmail:** purelyraghav@gmail.com
 
 *“The security of a system is only as strong as its weakest link. I build to understand, break to improve.”*
